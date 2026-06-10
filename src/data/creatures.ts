@@ -1,0 +1,193 @@
+import { FossilCreature } from '@/types';
+
+export const creatures: FossilCreature[] = [
+  {
+    id: 'mammoth',
+    name: 'Mammuthus primigenius',
+    chineseName: '猛犸象',
+    era: '新生代',
+    period: '更新世晚期',
+    description: '猛犸象，又称长毛象，是一种已灭绝的大型象类动物。它们生活在距今约480万年至4000年前的更新世时期，广泛分布于北半球的寒冷地区。猛犸象体型庞大，肩高可达4米，体重可达8吨。它们最显著的特征是长而弯曲的象牙和覆盖全身的浓密长毛，以适应冰期的严寒气候。',
+    image: 'mammoth',
+    gridSize: { rows: 4, cols: 5 },
+    pieces: [
+      {
+        id: 'mammoth-skull',
+        name: '头骨',
+        creatureId: 'mammoth',
+        svgPath: 'M20,30 Q10,20 15,5 Q25,0 35,5 Q40,20 30,30 Q25,35 20,30 Z M18,12 Q15,8 18,6 Q22,6 22,10 Q22,14 18,12 Z M32,12 Q28,8 32,6 Q36,6 36,10 Q36,14 32,12 Z',
+        gridPosition: { row: 0, col: 0 },
+        layerDepth: 0,
+        color: '#FFFFF0',
+      },
+      {
+        id: 'mammoth-tusk-left',
+        name: '左象牙',
+        creatureId: 'mammoth',
+        svgPath: 'M5,35 Q-10,50 -5,70 Q5,80 15,75 Q10,60 15,45 Q18,38 12,35 Z',
+        gridPosition: { row: 1, col: 0 },
+        layerDepth: 1,
+        color: '#FFFFF0',
+      },
+      {
+        id: 'mammoth-tusk-right',
+        name: '右象牙',
+        creatureId: 'mammoth',
+        svgPath: 'M35,35 Q42,38 45,45 Q50,60 45,75 Q55,80 65,70 Q60,50 45,35 Z',
+        gridPosition: { row: 1, col: 4 },
+        layerDepth: 1,
+        color: '#FFFFF0',
+      },
+      {
+        id: 'mammoth-spine',
+        name: '脊椎',
+        creatureId: 'mammoth',
+        svgPath: 'M28,10 L30,5 L32,10 L30,15 Z M28,20 L30,15 L32,20 L30,25 Z M28,30 L30,25 L32,30 L30,35 Z M28,40 L30,35 L32,40 L30,45 Z',
+        gridPosition: { row: 0, col: 2 },
+        layerDepth: 2,
+        color: '#FFFFF0',
+      },
+      {
+        id: 'mammoth-ribs',
+        name: '肋骨',
+        creatureId: 'mammoth',
+        svgPath: 'M10,15 Q20,10 30,15 Q40,10 50,15 M10,25 Q20,20 30,25 Q40,20 50,25 M10,35 Q20,30 30,35 Q40,30 50,35',
+        gridPosition: { row: 1, col: 2 },
+        layerDepth: 2,
+        color: '#FFFFF0',
+      },
+      {
+        id: 'mammoth-leg-front',
+        name: '前腿',
+        creatureId: 'mammoth',
+        svgPath: 'M18,50 L16,80 L22,80 L24,50 Z M14,80 L16,75 L22,75 L24,80 Q20,85 14,80 Z',
+        gridPosition: { row: 2, col: 1 },
+        layerDepth: 0,
+        color: '#FFFFF0',
+      },
+      {
+        id: 'mammoth-leg-back',
+        name: '后腿',
+        creatureId: 'mammoth',
+        svgPath: 'M36,50 L34,80 L40,80 L42,50 Z M32,80 L34,75 L40,75 L42,80 Q38,85 32,80 Z',
+        gridPosition: { row: 2, col: 3 },
+        layerDepth: 1,
+        color: '#FFFFF0',
+      },
+      {
+        id: 'mammoth-tail',
+        name: '尾巴',
+        creatureId: 'mammoth',
+        svgPath: 'M50,30 L55,25 L58,35 L52,40 Z',
+        gridPosition: { row: 0, col: 4 },
+        layerDepth: 2,
+        color: '#FFFFF0',
+      },
+    ],
+  },
+  {
+    id: 'trex',
+    name: 'Tyrannosaurus rex',
+    chineseName: '霸王龙',
+    era: '中生代',
+    period: '白垩纪晚期',
+    description: '霸王龙，全名雷克斯暴龙，是史上最著名的肉食性恐龙之一。它们生活在距今约6800万至6600万年前的白垩纪晚期。霸王龙体型巨大，体长可达12米，臀高约4米，体重约8吨。它们拥有巨大的头部、强壮的颌骨和锋利的牙齿，咬合力可达数吨，是当时食物链的顶端掠食者。',
+    image: 'trex',
+    gridSize: { rows: 4, cols: 6 },
+    pieces: [
+      {
+        id: 'trex-skull',
+        name: '头骨',
+        creatureId: 'trex',
+        svgPath: 'M5,20 Q0,10 10,5 Q25,0 35,10 Q40,20 30,28 Q20,35 10,30 Q3,28 5,20 Z M15,15 L20,12 L20,18 Z M25,28 L28,25 L30,30 L27,32 Z',
+        gridPosition: { row: 0, col: 0 },
+        layerDepth: 4,
+        color: '#F5F5DC',
+      },
+      {
+        id: 'trex-jaw',
+        name: '下颌',
+        creatureId: 'trex',
+        svgPath: 'M5,28 L35,30 L30,40 L10,38 Q5,35 5,28 Z M10,32 L12,36 L14,32 L16,36 L18,32 L20,36 L22,32 L24,36 L26,32 L28,36',
+        gridPosition: { row: 1, col: 0 },
+        layerDepth: 5,
+        color: '#F5F5DC',
+      },
+      {
+        id: 'trex-neck',
+        name: '颈椎',
+        creatureId: 'trex',
+        svgPath: 'M32,20 L42,15 L48,22 L40,30 Z M38,18 L42,16 L44,22 L40,24 Z',
+        gridPosition: { row: 0, col: 1 },
+        layerDepth: 5,
+        color: '#F5F5DC',
+      },
+      {
+        id: 'trex-spine',
+        name: '脊椎',
+        creatureId: 'trex',
+        svgPath: 'M45,20 L55,18 L65,22 L75,20 L85,25 M48,28 L58,26 L68,30 L78,28 L88,32',
+        gridPosition: { row: 0, col: 3 },
+        layerDepth: 4,
+        color: '#F5F5DC',
+      },
+      {
+        id: 'trex-tail',
+        name: '尾巴',
+        creatureId: 'trex',
+        svgPath: 'M85,25 L100,20 L115,28 L105,35 L90,33 Z',
+        gridPosition: { row: 0, col: 5 },
+        layerDepth: 4,
+        color: '#F5F5DC',
+      },
+      {
+        id: 'trex-ribs',
+        name: '肋骨',
+        creatureId: 'trex',
+        svgPath: 'M50,30 L55,50 M58,30 L62,52 M66,30 L70,52 M74,30 L77,50',
+        gridPosition: { row: 1, col: 3 },
+        layerDepth: 5,
+        color: '#F5F5DC',
+      },
+      {
+        id: 'trex-leg',
+        name: '后腿',
+        creatureId: 'trex',
+        svgPath: 'M58,50 L55,85 L65,85 L62,50 Z M50,85 L55,80 L65,80 L70,85 Q60,92 50,85 Z',
+        gridPosition: { row: 2, col: 2 },
+        layerDepth: 4,
+        color: '#F5F5DC',
+      },
+      {
+        id: 'trex-leg-back',
+        name: '后腿',
+        creatureId: 'trex',
+        svgPath: 'M72,50 L69,85 L79,85 L76,50 Z M64,85 L69,80 L79,80 L84,85 Q74,92 64,85 Z',
+        gridPosition: { row: 2, col: 4 },
+        layerDepth: 5,
+        color: '#F5F5DC',
+      },
+      {
+        id: 'trex-arm',
+        name: '前肢',
+        creatureId: 'trex',
+        svgPath: 'M52,35 L50,45 L55,48 L58,40 Z',
+        gridPosition: { row: 1, col: 2 },
+        layerDepth: 5,
+        color: '#F5F5DC',
+      },
+    ],
+  },
+];
+
+export const getCreatureById = (id: string): FossilCreature | undefined => {
+  return creatures.find((c) => c.id === id);
+};
+
+export const getPieceById = (pieceId: string) => {
+  for (const creature of creatures) {
+    const piece = creature.pieces.find((p) => p.id === pieceId);
+    if (piece) return { creature, piece };
+  }
+  return null;
+};
